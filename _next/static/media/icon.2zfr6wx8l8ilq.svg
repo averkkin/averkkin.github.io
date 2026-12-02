@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.8 23.5 60 60" fill="none">
+  <defs>
+    <!-- правая нога уходит в темноту -->
+    <linearGradient id="r" x1="55" y1="30" x2="70" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e7e5e1"/>
+      <stop offset="1" stop-color="#e7e5e1" stop-opacity="0"/>
+    </linearGradient>
+    <!-- перекладина слегка гаснет к правой ноге -->
+    <linearGradient id="b" x1="50" y1="0" x2="74" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e7e5e1"/>
+      <stop offset="1" stop-color="#e7e5e1" stop-opacity="0"/>
+    </linearGradient>
+    <!-- прозрачный зазор вокруг правой ноги: она лежит поверх левой ноги и перекладины (и у вершины тоже), хвоста справа нет -->
+    <mask id="g" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+      <rect width="100" height="100" fill="#fff"/>
+      <polygon points="45,26 55,26 73,74 63,74" fill="#000" stroke="#000" stroke-width="6.5" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <!-- тёмная подложка только у иконки вкладки: светлый знак иначе не виден на светлой панели браузера -->
+  <rect x="18.8" y="23.5" width="60" height="60" rx="11" fill="#111111"/>
+  <polygon points="34.2,55 64,55 64,61 32,61" fill="url(#b)" mask="url(#g)"/>
+  <polygon points="45,26 55,26 34.58,81 24.58,81" fill="#e7e5e1" mask="url(#g)"/>
+  <polygon points="45,26 55,26 73,74 63,74" fill="url(#r)"/>
+</svg>
